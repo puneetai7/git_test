@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puneet Warathe — AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Noise overlay -->
+<div class="noise"></div>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">PW<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Work</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:puneetaiexplorer@gmail.com" class="nav-cta">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg-text">AI</div>
+
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="pulse-dot"></span>
+        Available for Opportunities · Dublin, IE
+      </div>
+      <h1 class="hero-title">
+        <span class="line-mask"><span>Puneet</span></span>
+        <span class="line-mask"><span>Warathe</span></span>
+      </h1>
+      <p class="hero-role">AI / ML <em>Engineer</em></p>
+      <p class="hero-sub">
+        Building production-ready AI systems, LLM applications, and agentic workflows across FinTech, Cybersecurity & Healthcare.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Years Exp.</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Domains</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">MSc</span><span class="stat-label">AI for Biz</span></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Interactive SVG Avatar -->
+      <div class="avatar-container" id="avatarContainer">
+        <svg class="avatar-svg" id="avatarSvg" viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="skinGrad" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#c8956c"/>
+              <stop offset="100%" stop-color="#a0694a"/>
+            </radialGradient>
+            <radialGradient id="faceGrad" cx="50%" cy="35%" r="55%">
+              <stop offset="0%" stop-color="#d4956a"/>
+              <stop offset="60%" stop-color="#c07c52"/>
+              <stop offset="100%" stop-color="#a0694a"/>
+            </radialGradient>
+            <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00f5d420" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#00000000" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="softShadow">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#00000060"/>
+            </filter>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="4" result="blur"/>
+              <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+            </filter>
+            <clipPath id="bodyClip">
+              <rect x="80" y="300" width="260" height="220" rx="20"/>
+            </clipPath>
+            <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1a1a1a"/>
+              <stop offset="100%" stop-color="#0d0d0d"/>
+            </linearGradient>
+            <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f5d4"/>
+              <stop offset="100%" stop-color="#0081a7"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Glow bg -->
+          <ellipse cx="210" cy="350" rx="160" ry="180" fill="url(#bgGlow)"/>
+
+          <!-- Outer ring -->
+          <circle cx="210" cy="210" r="175" fill="none" stroke="#00f5d415" stroke-width="1"/>
+          <circle cx="210" cy="210" r="160" fill="none" stroke="#00f5d420" stroke-width="0.5" stroke-dasharray="4 8"/>
+
+          <!-- Floating tech nodes - animated -->
+          <circle class="orbit-node" cx="60" cy="160" r="4" fill="#00f5d4"/>
+          <circle class="orbit-node-2" cx="360" cy="130" r="3" fill="#f72585"/>
+          <circle class="orbit-node-3" cx="55" cy="300" r="5" fill="#7b2fff"/>
+          <circle class="orbit-node-4" cx="365" cy="290" r="3.5" fill="#00f5d4"/>
+
+          <!-- Connection lines -->
+          <line class="conn-line" x1="60" y1="160" x2="120" y2="200" stroke="#00f5d420" stroke-width="1"/>
+          <line class="conn-line" x1="360" y1="130" x2="300" y2="200" stroke="#f7258520" stroke-width="1"/>
+
+          <!-- Body / shirt -->
+          <path d="M 100 470 L 80 350 Q 75 310 120 300 L 145 295 L 165 310 L 210 290 L 255 310 L 275 295 Q 325 300 340 350 L 320 470 Z" fill="url(#shirtGrad)" filter="url(#softShadow)"/>
+
+          <!-- Collar / neck -->
+          <path d="M 175 295 Q 210 315 245 295 L 240 310 Q 210 330 180 310 Z" fill="#1a1a1a"/>
+
+          <!-- White inner tee -->
+          <path d="M 185 310 Q 210 325 235 310 L 230 380 Q 210 395 190 380 Z" fill="#e8e8e8"/>
+
+          <!-- Lanyard -->
+          <path d="M 185 310 Q 200 350 205 380 L 215 380 Q 220 350 235 310" fill="none" stroke="#3a6fc4" stroke-width="3" stroke-linecap="round"/>
+          <!-- Badge -->
+          <rect x="195" y="375" width="30" height="38" rx="3" fill="white" stroke="#ddd" stroke-width="1"/>
+          <rect x="200" y="380" width="20" height="6" rx="1" fill="#3a6fc4"/>
+          <rect x="200" y="390" width="14" height="3" rx="1" fill="#aaa"/>
+          <rect x="200" y="396" width="18" height="3" rx="1" fill="#ccc"/>
+          <rect x="200" y="402" width="12" height="3" rx="1" fill="#aaa"/>
+          <text x="210" y="406" text-anchor="middle" fill="#555" font-size="3.5" font-family="monospace">DTS2026</text>
+
+          <!-- Neck -->
+          <path d="M 188 260 Q 195 285 210 290 Q 225 285 232 260 L 228 255 Q 210 270 192 255 Z" fill="url(#skinGrad)"/>
+
+          <!-- Head -->
+          <ellipse cx="210" cy="200" rx="72" ry="80" fill="url(#faceGrad)" filter="url(#softShadow)"/>
+
+          <!-- Hair -->
+          <path d="M 140 185 Q 138 130 175 118 Q 210 108 245 118 Q 282 130 280 185 Q 272 155 255 148 Q 238 142 210 140 Q 182 142 165 148 Q 148 155 140 185 Z" fill="#1a0f0a"/>
+          <!-- Hair detail -->
+          <path d="M 155 148 Q 170 135 210 132 Q 250 135 265 148" fill="none" stroke="#2a1a12" stroke-width="3"/>
+
+          <!-- Eyebrows -->
+          <path d="M 173 175 Q 185 169 197 172" stroke="#2a1a12" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M 223 172 Q 235 169 247 175" stroke="#2a1a12" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+          <!-- Eyes -->
+          <g class="eye-left" id="eyeLeft">
+            <ellipse cx="185" cy="188" rx="12" ry="11" fill="white"/>
+            <ellipse cx="185" cy="188" rx="8" ry="8" fill="#2a1a12"/>
+            <ellipse cx="185" cy="188" rx="5" ry="5" fill="#1a0f0a"/>
+            <circle cx="188" cy="185" r="2.5" fill="white"/>
+            <!-- Lid -->
+            <path d="M 173 185 Q 185 179 197 185" stroke="#1a0f0a" stroke-width="1.5" fill="none"/>
+          </g>
+          <g class="eye-right" id="eyeRight">
+            <ellipse cx="235" cy="188" rx="12" ry="11" fill="white"/>
+            <ellipse cx="235" cy="188" rx="8" ry="8" fill="#2a1a12"/>
+            <ellipse cx="235" cy="188" rx="5" ry="5" fill="#1a0f0a"/>
+            <circle cx="238" cy="185" r="2.5" fill="white"/>
+            <path d="M 223 185 Q 235 179 247 185" stroke="#1a0f0a" stroke-width="1.5" fill="none"/>
+          </g>
+
+          <!-- Nose -->
+          <path d="M 205 198 Q 202 215 196 220 Q 204 226 210 224 Q 216 226 224 220 Q 218 215 215 198" fill="none" stroke="#96583a" stroke-width="1.5" stroke-linecap="round"/>
+          <ellipse cx="200" cy="221" rx="5" ry="3.5" fill="#96583a" opacity="0.5"/>
+          <ellipse cx="220" cy="221" rx="5" ry="3.5" fill="#96583a" opacity="0.5"/>
+
+          <!-- Smile -->
+          <path id="avatarMouth" d="M 193 236 Q 210 248 227 236" stroke="#7a3d25" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+          <!-- Ear -->
+          <ellipse cx="139" cy="205" rx="11" ry="14" fill="#b8724e"/>
+          <ellipse cx="281" cy="205" rx="11" ry="14" fill="#b8724e"/>
+          <path d="M 143 196 Q 139 205 143 214" stroke="#96583a" stroke-width="1.5" fill="none"/>
+
+          <!-- Floating UI chips -->
+          <g class="float-chip chip-1" transform="translate(20, 140)">
+            <rect width="80" height="26" rx="13" fill="#00f5d415" stroke="#00f5d450" stroke-width="1"/>
+            <circle cx="18" cy="13" r="5" fill="#00f5d4"/>
+            <text x="30" y="17.5" fill="#00f5d4" font-size="9" font-family="DM Mono, monospace">LangChain</text>
+          </g>
+          <g class="float-chip chip-2" transform="translate(295, 100)">
+            <rect width="68" height="26" rx="13" fill="#f7258515" stroke="#f7258550" stroke-width="1"/>
+            <circle cx="18" cy="13" r="5" fill="#f72585"/>
+            <text x="30" y="17.5" fill="#f72585" font-size="9" font-family="DM Mono, monospace">RAG</text>
+          </g>
+          <g class="float-chip chip-3" transform="translate(18, 340)">
+            <rect width="72" height="26" rx="13" fill="#7b2fff15" stroke="#7b2fff50" stroke-width="1"/>
+            <circle cx="18" cy="13" r="5" fill="#7b2fff"/>
+            <text x="30" y="17.5" fill="#7b2fff" font-size="9" font-family="DM Mono, monospace">Agentic</text>
+          </g>
+          <g class="float-chip chip-4" transform="translate(295, 350)">
+            <rect width="80" height="26" rx="13" fill="#00f5d415" stroke="#00f5d450" stroke-width="1"/>
+            <circle cx="18" cy="13" r="5" fill="#00f5d4"/>
+            <text x="30" y="17.5" fill="#00f5d4" font-size="9" font-family="DM Mono, monospace">Azure AI</text>
+          </g>
+
+          <!-- Waving hand emoji area (right arm hint) -->
+          <path id="waveArm" d="M 310 340 Q 340 320 350 295 Q 360 275 345 265 Q 335 255 325 275 Q 320 260 308 265 Q 300 270 310 285 Q 295 275 285 285 Q 278 295 295 308" fill="url(#skinGrad)"/>
+        </svg>
+
+        <!-- Avatar interaction hint -->
+        <div class="avatar-hint">
+          <span>👋</span> Hover to interact
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-label">01 / About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-heading">Engineering AI that<br><em>actually works</em> in production.</h2>
+        <p>I'm an AI/ML Engineer with 4+ years of experience turning research prototypes into battle-tested systems. From LLM-powered security copilots to KYC automation pipelines processing thousands of documents — I build AI that ships.</p>
+        <p>Currently pursuing an <strong>MSc in AI for Business</strong> at the National College of Ireland, with a research focus on Agentic AI and enterprise adoption. My thesis project, <strong>RouteForgeAI</strong>, generates personalised AI adoption roadmaps for Dublin's food & beverage SMEs — cutting through the jargon to deliver real, actionable plans.</p>
+        <p>In June 2026 I volunteered at the <strong>Dublin Tech Summit</strong>, engaging with AI researchers, startup founders, and enterprise technology leaders shaping the next wave of innovation.</p>
+        <div class="about-links">
+          <a href="https://linkedin.com/in/puneetwarathe-ai4business" target="_blank" class="link-tag">↗ LinkedIn</a>
+          <a href="mailto:puneetaiexplorer@gmail.com" class="link-tag">↗ Email</a>
+          <a href="https://www.linkedin.com/company/routeforge-ai/" target="_blank" class="link-tag">↗ RouteForgeAI</a>
+        </div>
+      </div>
+      <div class="about-side">
+        <div class="about-card">
+          <div class="about-card-icon">🎓</div>
+          <div>
+            <div class="about-card-title">MSc AI for Business</div>
+            <div class="about-card-sub">National College of Ireland · 2026–2027</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🏆</div>
+          <div>
+            <div class="about-card-title">Azure AI Engineer Associate</div>
+            <div class="about-card-sub">Microsoft Certified · 2022</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🌍</div>
+          <div>
+            <div class="about-card-title">Dublin Tech Summit 2026</div>
+            <div class="about-card-sub">Volunteer & Participant</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">⭐</div>
+          <div>
+            <div class="about-card-title">Star Performer of the Year</div>
+            <div class="about-card-sub">Cloudstrats Pvt Ltd · 2022</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">📄</div>
+          <div>
+            <div class="about-card-title">Published Research Paper</div>
+            <div class="about-card-sub">Agentic AI for SME Adoption · 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience section" id="experience">
+  <div class="container">
+    <div class="section-label">02 / Work Experience</div>
+    <h2 class="section-heading">Where I've <em>built things</em>.</h2>
+    <div class="timeline">
+
+      <div class="timeline-item" data-year="2025–2026">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">Product Lead — AI/ML</div>
+              <div class="tl-company">Velox Solution Pvt Ltd · Mumbai</div>
+            </div>
+            <div class="tl-date">Jul 2025 – Jan 2026</div>
+          </div>
+          <ul class="tl-points">
+            <li>Architected <strong>Unified Endpoint Security Management (UESM)</strong> with LLM-based phishing detection for email & URL threats.</li>
+            <li>Built UEBA system with <strong>38+ ML/DL behaviour baselines</strong> for anomaly detection and threat investigation.</li>
+            <li>Designed & deployed AI agents with contextual reasoning and automated task execution within enterprise security workflows.</li>
+            <li>Built and deployed an <strong>LLM-powered AI copilot</strong> for alert summarisation, contextual analysis and response recommendations.</li>
+          </ul>
+          <div class="tl-tags">
+            <span>LLMs</span><span>UEBA</span><span>AI Agents</span><span>Security</span><span>MLOps</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2023–2025">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">Sr. AI/ML Engineer</div>
+              <div class="tl-company">AiNxt Technovation Pvt Ltd</div>
+            </div>
+            <div class="tl-date">Oct 2023 – Jun 2025</div>
+          </div>
+          <ul class="tl-points">
+            <li>Built <strong>ML-driven document verification & OCR pipelines</strong> — multilingual (English + Hindi) — robust to low-light, skewed, and noisy images.</li>
+            <li>Led end-to-end <strong>KYC onboarding automation</strong> from document upload through identity verification, fraud detection and live face recognition.</li>
+            <li>Significantly reduced manual review time and increased throughput; implemented KYC/AML compliance & data encryption.</li>
+          </ul>
+          <div class="tl-tags">
+            <span>OCR</span><span>KYC</span><span>Computer Vision</span><span>NLP</span><span>Fraud Detection</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-year="2021–2023">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">Executive — AI/ML</div>
+              <div class="tl-company">Cloudstrats Pvt Ltd · Mumbai</div>
+            </div>
+            <div class="tl-date">Jun 2021 – Sep 2023</div>
+          </div>
+          <ul class="tl-points">
+            <li>Key contributor on <strong>HealAI</strong> — an AI-driven healthcare product for diagnosis and treatment planning.</li>
+            <li>Improved OCR accuracy from 92% → 96% (English) and 76% → 85% (Hindi); built proofreading & error-detection modules.</li>
+            <li>Developed vehicle intelligence systems: violation detection, number plate analysis, and damage estimation.</li>
+          </ul>
+          <div class="tl-tags">
+            <span>Healthcare AI</span><span>OCR</span><span>Computer Vision</span><span>Video Analysis</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects section" id="projects">
+  <div class="container">
+    <div class="section-label">03 / Featured Projects</div>
+    <h2 class="section-heading">Things I've <em>shipped</em>.</h2>
+    <div class="projects-grid">
+
+      <div class="project-card featured">
+        <div class="project-glow"></div>
+        <div class="project-number">01</div>
+        <div class="project-content">
+          <div class="project-tags"><span class="ptag accent">Research Project</span><span class="ptag">Agentic AI</span><span class="ptag">MSc Thesis</span></div>
+          <h3 class="project-title">RouteForgeAI</h3>
+          <p class="project-desc">An agentic AI system generating personalised AI adoption roadmaps for Food & Beverage SMEs in Dublin. Helps cafes, bakeries and restaurants navigate AI without the jargon, the cost, or the confusion. Published as a research paper.</p>
+          <a href="https://www.linkedin.com/company/routeforge-ai/" target="_blank" class="project-link">View Project ↗</a>
+        </div>
+        <div class="project-visual">
+          <div class="project-icon-big">🗺️</div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">02</div>
+        <div class="project-content">
+          <div class="project-tags"><span class="ptag">Security AI</span><span class="ptag">LLM</span></div>
+          <h3 class="project-title">UESM Security Copilot</h3>
+          <p class="project-desc">LLM-powered phishing detection & UEBA with 38+ ML/DL behaviour baselines. Conversational AI copilot for enterprise security alert triage.</p>
+        </div>
+        <div class="project-visual"><div class="project-icon-big">🛡️</div></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">03</div>
+        <div class="project-content">
+          <div class="project-tags"><span class="ptag">Healthcare AI</span><span class="ptag">CNN</span></div>
+          <h3 class="project-title">COVID-19 X-ray Detector</h3>
+          <p class="project-desc">CNN-based X-ray image detection model reducing diagnosis time by 80%. Final-year project demonstrating AI potential in healthcare innovation.</p>
+        </div>
+        <div class="project-visual"><div class="project-icon-big">🫁</div></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">04</div>
+        <div class="project-content">
+          <div class="project-tags"><span class="ptag">FinTech</span><span class="ptag">OCR</span></div>
+          <h3 class="project-title">KYC Automation Pipeline</h3>
+          <p class="project-desc">End-to-end identity verification system with multilingual OCR, tamper detection, live face verification, and KYC/AML compliance.</p>
+        </div>
+        <div class="project-visual"><div class="project-icon-big">🪪</div></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">05</div>
+        <div class="project-content">
+          <div class="project-tags"><span class="ptag">Healthcare</span><span class="ptag">NLP</span></div>
+          <h3 class="project-title">HealAI — Healthcare Platform</h3>
+          <p class="project-desc">AI-driven diagnosis and treatment planning product. Improved Hindi OCR accuracy from 76% → 85% and built video analysis with speaker timelines.</p>
+        </div>
+        <div class="project-visual"><div class="project-icon-big">🏥</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section section" id="skills">
+  <div class="container">
+    <div class="section-label">04 / Skills & Stack</div>
+    <h2 class="section-heading">What I <em>work with</em>.</h2>
+
+    <div class="skills-orbit-container">
+      <!-- Central hub -->
+      <div class="skills-hub">
+        <span>AI/ML</span>
+        <span class="hub-sub">Stack</span>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-cluster">
+          <div class="cluster-title">Generative & Agentic AI</div>
+          <div class="skill-pills">
+            <span>LLMs</span><span>LangChain</span><span>RAG</span><span>Multi-agent</span><span>Function Calling</span><span>Tool Calling</span><span>Conversational AI</span>
+          </div>
+        </div>
+        <div class="skill-cluster">
+          <div class="cluster-title">ML / DL Frameworks</div>
+          <div class="skill-pills">
+            <span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>OpenCV</span><span>NLTK</span><span>Pandas</span><span>NumPy</span>
+          </div>
+        </div>
+        <div class="skill-cluster">
+          <div class="cluster-title">Cloud & MLOps</div>
+          <div class="skill-pills">
+            <span>Azure AI Services</span><span>AWS</span><span>Model Deployment</span><span>AI Pipelines</span><span>CI/CD</span><span>REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-cluster">
+          <div class="cluster-title">Domains</div>
+          <div class="skill-pills">
+            <span>NLP</span><span>Computer Vision</span><span>OCR</span><span>Document Processing</span><span>Cybersecurity AI</span><span>Healthcare AI</span><span>FinTech</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proficiency bars -->
+    <div class="proficiency-bars">
+      <div class="prof-item">
+        <div class="prof-label"><span>Python & ML Engineering</span><span>95%</span></div>
+        <div class="prof-bar"><div class="prof-fill" style="--w:95%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-label"><span>LLM / Generative AI</span><span>90%</span></div>
+        <div class="prof-bar"><div class="prof-fill" style="--w:90%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-label"><span>Computer Vision & OCR</span><span>88%</span></div>
+        <div class="prof-bar"><div class="prof-fill" style="--w:88%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-label"><span>Cloud (Azure / AWS)</span><span>82%</span></div>
+        <div class="prof-bar"><div class="prof-fill" style="--w:82%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-label"><span>Agentic AI Systems</span><span>85%</span></div>
+        <div class="prof-bar"><div class="prof-fill" style="--w:85%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section" id="contact">
+  <div class="container">
+    <div class="section-label">05 / Contact</div>
+    <div class="contact-inner">
+      <h2 class="contact-headline">Let's build something<br><em>intelligent</em> together.</h2>
+      <p class="contact-sub">Open to AI/ML engineering roles, research collaborations, and consultancy in Dublin & remote.</p>
+      <div class="contact-links">
+        <a href="mailto:puneetaiexplorer@gmail.com" class="contact-btn">
+          <span class="contact-btn-icon">✉️</span>
+          puneetaiexplorer@gmail.com
+        </a>
+        <a href="tel:+353894932639" class="contact-btn">
+          <span class="contact-btn-icon">📞</span>
+          +353 89 493 2639
+        </a>
+        <a href="https://linkedin.com/in/puneetwarathe-ai4business" target="_blank" class="contact-btn">
+          <span class="contact-btn-icon">💼</span>
+          linkedin.com/in/puneetwarathe-ai4business
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">PW<span class="dot">.</span></div>
+    <div class="footer-copy">© 2026 Puneet Warathe · AI/ML Engineer · Dublin</div>
+    <div class="footer-right">Built with curiosity & caffeine ☕</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
